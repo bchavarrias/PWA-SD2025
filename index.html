@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--Codificción de caracteres /tildes-->
+    <meta charset="UTF-8">
+    <!--Compatibilidad con IE-->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!--Adaptación a dispositivos móviles / Viewport Responsive-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--Icono de la pestaña-->
+    <link rel="icon" href="img/icon.png" type="image/png">
+    <!--Color  de la aplicación-->
+    <meta name="theme-color" content="#1976d2">
+    <!--Optimización para movil -->
+    <meta name="MobileOptimized" content="width">
+    
+    <!--Que sepa que esto es una PWA-->
+    <meta name="HandheldFriendly" content="true">
+    <!--Optimización para iOS -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="PWA SD2025">
+    <!--configuración para icono-->
+    <link rel="apple-touch-icon" href="img/icon.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="img/icon.png">
+    <link rel="apple-touch-startup-image" href="img/icon.png">
+
+    <!--Manifesto-->
+    <link rel="manifest" href="manifest.json">
+
+    <!--Estilos CSS-->
+    <link rel="stylesheet" href="css/styles.css">
+    <!--Scripts JS-->
+    <script src="js/app.js" defer></script> 
+    <!--jQuery -->  
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+
+    <title>PWA SD2025</title>
+
+    <meta property="og:type" content="website">
+    <meta name="description" content="Curriculum vitae a templale Bootstrap based useful for freelancer or any professional.">
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto+Condensed:400,400i,700,700i">
+    <link rel="stylesheet" href="fonts/fontawesome-all.min.css">
+    
+</head>
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#nav_sections" data-bs-offset="60">
+    <nav class="navbar navbar-light navbar-expand-md fixed-top navbar-dark bg-dark px-3" id="nav_sections">
+        <div class="container-fluid"><a class="navbar-brand" href="#"><a href="#" id="firm">
+    <svg xmlns="http://www.w3.org/2000/svg" version="1.0" width="1087.000000pt" height="197.000000pt" viewBox="0 0 1087.000000 197.000000" preserveAspectRatio="xMidYMid meet">
+<g transform="translate(0.000000,197.000000) scale(0.100000,-0.100000)" fill="#000000" stroke="none">
+<path d="M6070 1914 c-44 -9 -154 -46 -195 -67 -170 -85 -292 -211 -798 -820 -109 -131 -229 -273 -267 -316 l-68 -78 -144 -6 c-291 -13 -502 -73 -651 -186 -57 -42 -107 -114 -107 -150 1 -41 35 -106 71 -134 101 -77 240 -92 389 -43 157 51 359 156 457 236 l48 40 170 0 c289 0 645 -35 808 -80 37 -10 67 -15 67 -10 0 5 -11 21 -24 37 l-24 29 51 18 c79 28 150 78 256 180 96 93 96 93 156 98 107 10 256 92 413 228 l83 72 44 -22 c25 -12 63 -24 85 -27 22 -3 43 -9 45 -13 3 -4 -27 -33 -65 -65 -155 -124 -215 -214 -214 -315 2 -105 47 -150 153 -150 52 0 72 6 146 45 95 50 173 102 321 215 l101 78 -14 -52 c-17 -63 -10 -145 18 -203 24 -49 83 -83 145 -83 140 0 458 150 705 332 132 97 128 87 -34 -78 -80 -82 -98 -106 -99 -132 -1 -42 17 -62 59 -62 64 0 139 52 499 345 82 67 82 63 2 -48 -80 -111 -93 -143 -92 -220 0 -51 5 -73 20 -94 34 -45 70 -66 124 -71 45 -4 61 0 125 32 40 21 130 81 200 134 70 53 136 103 146 110 17 13 18 12 9 -19 -25 -87 -9 -170 45 -225 41 -43 43 -44 106 -44 50 0 77 6 124 29 113 54 377 256 637 490 142 127 148 131 170 117 20 -12 32 -12 86 -1 34 7 86 16 115 20 49 6 51 5 32 -10 -11 -9 -65 -41 -120 -72 -310 -173 -412 -242 -450 -307 -14 -24 -25 -56 -25 -73 0 -38 36 -91 78 -116 31 -18 41 -19 130 -9 54 6 151 25 217 42 139 35 203 40 236 16 26 -18 59 -21 59 -6 0 31 -98 173 -131 190 -40 22 -164 10 -282 -27 -75 -23 -76 -4 -5 54 119 95 301 214 511 332 35 20 57 39 57 50 0 9 -22 39 -50 66 -44 44 -56 50 -107 56 -74 9 -260 -7 -349 -29 l-69 -17 2 -48 1 -47 -116 -83 c-223 -159 -607 -404 -668 -427 -77 -30 -96 24 -43 119 78 139 377 471 515 573 59 43 66 45 150 52 218 16 616 64 628 76 13 13 0 26 -49 50 -82 40 -146 51 -307 57 -156 6 -158 6 -158 28 0 13 18 50 40 83 61 91 53 112 -46 112 -54 0 -73 -16 -159 -133 -48 -66 -78 -98 -95 -101 -14 -3 -83 -10 -155 -16 -116 -10 -322 -36 -563 -71 -87 -13 -97 -23 -48 -48 16 -7 36 -21 46 -31 29 -29 124 -43 305 -44 201 -1 203 -2 104 -91 -36 -33 -103 -102 -150 -153 -161 -178 -562 -452 -660 -452 l-31 0 4 55 c4 42 13 67 41 108 35 50 177 215 274 317 66 70 55 104 -39 116 -42 5 -45 4 -219 -128 -200 -151 -288 -213 -294 -207 -2 3 40 65 94 140 54 75 100 143 103 151 8 20 -1 32 -39 52 -60 30 -76 21 -141 -76 -33 -48 -140 -128 -367 -275 -233 -150 -412 -227 -558 -239 -70 -6 -76 -5 -87 15 -14 27 -2 68 40 134 31 50 52 57 82 30 27 -25 69 -18 162 26 153 71 318 204 346 276 24 63 -4 126 -71 160 -94 49 -286 -24 -484 -185 -190 -154 -593 -400 -697 -426 -25 -5 -28 -3 -28 18 0 57 114 170 324 320 71 51 131 98 133 104 2 6 -11 31 -30 55 -40 53 -69 59 -163 33 -87 -23 -131 -15 -259 46 -94 45 -118 53 -164 52 -103 -3 -121 -60 -46 -141 l46 -49 -38 -29 c-72 -57 -208 -144 -270 -174 -66 -31 -128 -48 -122 -33 2 6 25 53 52 105 80 159 84 241 14 293 -24 17 -31 18 -60 8 -25 -9 -40 -9 -63 0 -28 10 -39 7 -125 -36 -155 -77 -272 -176 -380 -323 -54 -72 -110 -193 -117 -248 -4 -41 -6 -44 -26 -33 -46 25 -170 49 -338 65 -98 10 -178 21 -178 26 0 5 24 37 54 70 58 68 225 289 410 545 207 286 377 454 548 541 125 65 161 50 97 -39 -75 -103 -324 -322 -504 -442 -66 -44 -122 -85 -124 -90 -6 -17 110 3 193 34 225 82 403 206 515 357 84 113 97 172 54 237 -35 53 -143 85 -233 68z m1950 -835 c0 -39 -158 -173 -277 -236 -58 -30 -68 -33 -71 -18 -2 9 5 26 15 37 41 47 191 172 238 199 51 29 95 38 95 18z m-1750 -41 c0 -22 -60 -140 -88 -170 -21 -25 -57 -23 -69 5 -16 35 3 66 89 145 53 47 68 52 68 20z m-259 -210 c12 -24 30 -54 40 -67 11 -13 19 -29 19 -35 0 -21 -91 -116 -156 -162 -76 -54 -144 -71 -144 -36 0 31 36 118 78 187 37 61 118 155 133 155 5 0 18 -19 30 -42z m-1572 -482 c-141 -107 -293 -158 -445 -147 -30 2 -38 30 -17 54 48 54 297 124 447 126 l59 1 -44 -34z"></path>
+<path d="M1256 1814 c-193 -26 -397 -84 -530 -151 -122 -61 -208 -124 -312 -228 -143 -142 -170 -209 -122 -305 66 -130 251 -178 634 -165 169 5 207 4 238 -9 30 -12 36 -20 36 -45 0 -123 -349 -273 -879 -380 -83 -17 -153 -31 -156 -31 -3 0 -5 -52 -5 -115 0 -92 3 -115 14 -115 8 0 70 7 138 15 480 60 919 263 1029 476 30 59 32 150 3 199 -24 42 -92 86 -165 106 -35 10 -140 18 -294 25 -242 9 -327 20 -378 45 -73 38 7 127 221 249 254 143 542 220 867 231 133 5 163 4 180 -9 17 -13 18 -18 7 -41 -21 -47 -62 -64 -414 -170 -84 -26 -109 -46 -73 -59 34 -14 217 -18 305 -8 114 13 197 41 270 90 73 49 93 78 92 136 -4 198 -316 313 -706 259z"></path>
+<path d="M2036 1175 c-194 -69 -426 -250 -589 -460 -111 -143 -135 -209 -101 -281 22 -46 64 -67 114 -59 54 9 207 112 302 203 43 41 81 72 84 69 4 -3 1 -44 -6 -90 -21 -138 12 -193 98 -164 72 25 289 184 547 402 33 28 69 57 80 65 31 24 -37 -66 -156 -205 -60 -70 -109 -133 -109 -141 0 -19 50 -54 78 -54 27 0 86 43 366 262 82 65 152 116 155 113 2 -3 -16 -27 -40 -53 -106 -110 -209 -255 -209 -293 0 -59 71 -78 139 -37 64 39 265 193 425 326 28 23 52 40 54 37 2 -2 -25 -46 -60 -97 -71 -103 -88 -141 -88 -202 0 -103 48 -164 135 -174 96 -10 197 50 513 306 133 108 354 319 366 349 7 16 6 27 -1 34 -13 13 -43 -7 -323 -216 -227 -170 -290 -212 -377 -252 -111 -51 -149 -41 -119 32 29 68 49 93 318 384 54 58 98 113 98 122 0 19 -68 69 -94 69 -25 0 -52 -16 -117 -69 -98 -80 -439 -314 -447 -307 -2 3 32 55 77 116 107 146 112 157 82 181 -46 38 -56 33 -303 -136 -178 -122 -241 -155 -185 -97 35 36 127 191 127 213 0 10 -12 32 -26 49 -37 43 -68 38 -112 -20 -38 -50 -117 -110 -345 -264 -238 -161 -367 -233 -367 -206 0 34 60 117 237 327 57 68 103 129 103 137 0 24 -68 69 -98 63 -19 -4 -32 1 -49 19 -29 32 -85 31 -177 -1z m124 -124 c0 -18 -383 -344 -484 -411 -67 -45 -76 -48 -76 -20 0 61 281 324 425 397 75 39 135 54 135 34z"></path>
+</g>
+</svg></a></a><button data-bs-toggle="collapse" class="navbar-toggler collapsed" data-bs-target="#nav_link_sections"><span class="visually-hidden">Toggle navigation</span><div class="navbar-toggler"><span></span><span></span><span></span><span></span>
+</div></button>
+            <div class="collapse navbar-collapse" id="nav_link_sections">
+                <ul class="navbar-nav navbar-nav-scroll text-end ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#about">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div id="about" class="bghero"></div>
+    <article class="flex-column mx-auto shadow-lg">
+    
+        <section id="education">
+            <div class="row g-0 title" data-bss-disabled-mobile="true" data-aos="fade-up">
+                <div class="col mx-2">
+                    <h2><i class="fas fa-user-graduate mx-3"></i>Education</h2>
+                </div>
+            </div>
+                      
+         
+            <div class="row g-0 row-cols-1 row-cols-md-2 edlevel">
+                <div class="col">
+                    <div class="card edtext" data-aos="fade-right">
+                        <div class="card-body">
+                            <h4 class="card-title">University</h4>
+                            <h6 class="text-muted card-subtitle mb-2">2010-2015</h6>
+                            <p class="card-text">Nullam id dolor id nibh ultricies vehicula ut id elit. Cras justo odio, dapibus ac facilisis in, egestas eget quam. Donec id elit non mi porta gravida at eget metus.&nbsp;Praesent consequat odio in maximus blandit. Vivamus id urna urna. Ut vel libero erat.<br></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col order-first order-md-last">
+                    <div data-aos="zoom-in" class="timeline">
+                        <div class="badge"><span>2010</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="skills">
+            <div class="row g-0 title">
+                <div class="col">
+                    <h2><i class="fas fa-users-cog mx-3"></i>Skills</h2>
+                </div>
+            </div>
+            <div class="row g-0 row-cols-3 d-lg-flex justify-content-lg-center pb-4">
+                <div class="col d-flex flex-column justify-content-center align-items-center">
+                    <h5>Physics</h5>
+                    <div class="progressCircle" data-value="40">
+                        <div class="number"></div>
+                        <div class="inner"></div>
+                        <div class="circle">
+                            <div class="bar left">
+                                <div class="filling"></div>
+                            </div>
+                            <div class="bar right">
+                                <div class="filling"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col d-flex flex-column justify-content-center align-items-center">
+                    <h5>Math</h5><!-- Start: progressCircle -->
+                    <div class="progressCircle" data-value="80">
+                        <div class="number"></div>
+                        <div class="inner"></div>
+                        <div class="circle">
+                            <div class="bar left">
+                                <div class="filling"></div>
+                            </div>
+                            <div class="bar right">
+                                <div class="filling"></div>
+                            </div>
+                        </div>
+                    </div><!-- End: progressCircle -->
+                </div>
+                <div class="col d-flex flex-column justify-content-center align-items-center">
+                    <h5>Autocad</h5><!-- Start: progressCircle -->
+                    <div class="progressCircle" data-value="90">
+                        <div class="number"></div>
+                        <div class="inner"></div>
+                        <div class="circle">
+                            <div class="bar left">
+                                <div class="filling"></div>
+                            </div>
+                            <div class="bar right">
+                                <div class="filling"></div>
+                            </div>
+                        </div>
+                    </div><!-- End: progressCircle -->
+                </div>
+            </div>
+            <div class="row g-0 row-cols-1 row-cols-md-2">
+                <div class="col">
+                    <div class="card">
+                        <div class="card-body">
+                            <div class="card-body">
+                                <h5>English</h5>
+                                <div class="progress">
+                                    <div class="progress-bar progress-bar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" data-aos="fade-right" style="width: 90%;"><span class="visually-hidden">90%</span></div>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h5>French</h5>
+                                <div class="progress">
+                                    <div class="progress-bar progress-bar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" data-aos="fade-right" style="width: 60%;"><span class="visually-hidden">60%</span></div>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h5>German</h5>
+                                <div class="progress">
+                                    <div class="progress-bar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" data-aos="fade-right" style="width: 80%;"><span class="visually-hidden">80%</span></div>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h5>Programing</h5>
+                                <div class="progress">
+                                    <div class="progress-bar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" data-aos="fade-right" style="width: 70%;"><span class="visually-hidden">70%</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card">
+                        <div class="card-body">
+                            <div class="card-body">
+                                <h5>Comunications</h5>
+                                <div class="progress">
+                                    <div class="progress-bar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" data-aos="fade-right" data-aos-delay="100" style="width: 85%;"><span class="visually-hidden">85%</span></div>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h5>Leadership</h5>
+                                <div class="progress">
+                                    <div class="progress-bar progress-bar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" data-aos="fade-right" style="width: 90%;"><span class="visually-hidden">90%</span></div>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h5>Collaborative</h5>
+                                <div class="progress">
+                                    <div class="progress-bar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" data-aos="fade-right" style="width: 90%;"><span class="visually-hidden">90%</span></div>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h5>organization</h5>
+                                <div class="progress">
+                                    <div class="progress-bar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" data-aos="fade-right" style="width: 80%;"><span class="visually-hidden">80%</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section data-aos="fade" data-aos-delay="50" id="experience">
+            <div class="row g-0 title">
+                <div class="col mx-2">
+                    <h2><i class="fas fa-cog mx-3"></i>Experience</h2>
+                </div>
+            </div>
+            <div class="card flex-md-row mt-4">
+                <div class="bg-info d-flex flex-column justify-content-center align-items-center col-12 col-md-3">
+                    <h5>Indoor Ltd</h5>
+                    <p class="text-white">2015-2016</p>
+                </div>
+                <div class="card-body">
+                    <h4 class="card-title">Project technical</h4>
+                    <h5 class="card-title">2016-2017</h5>
+                    <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce porta lacus orci, sit amet malesuada orci commodo at. Duis pretium congue arcu id convallis. Pellentesque id lacus et nunc mattis sagittis a in lorem. Duis nec pellentesque eros, at blandit risus. Praesent pellentesque ultrices ex quis pulvinar. Nunc ipsum ante, hendrerit vel quam et, accumsan consequat ipsum. Mauris at felis nisl.<br></p><a class="card-link" href="#" data-bs-target="#modal-1" data-bs-toggle="modal">Read More...</a>
+                </div>
+            </div>
+            <div class="card flex-md-row mt-4">
+                <div class="bg-info d-flex flex-column justify-content-center align-items-center col-12 col-md-3">
+                    <h4>Mall, SL</h4>
+                    <p class="text-white">2016-2018</p>
+                </div>
+                <div class="card-body">
+                    <h4 class="card-title">Maintenance manager<br></h4>
+                    <h5 class="card-title">2016-2018<br></h5>
+                    <p class="card-text">Donec blandit diam sit amet placerat rutrum. Cras sagittis ligula quis augue pellentesque laoreet. Morbi bibendum molestie nisl, eu aliquam libero posuere non. Cras at pellentesque purus. Aenean viverra, sapien a maximus venenatis, ipsum purus ornare velit, eu ultrices arcu nunc at turpis. Aliquam porta, nisl ac ornare aliquet, ipsum purus imperdiet neque, quis sollicitudin nisl diam id mauris.&nbsp;<br></p><a class="card-link" href="#" data-bs-target="#modal-2" data-bs-toggle="modal">Read More...</a>
+                </div>
+            </div>
+            <div class="card flex-md-row mt-4">
+                <div class="bg-info d-flex flex-column justify-content-center align-items-center col-12 col-md-3">
+                    <h4>Balancer</h4>
+                    <p class="text-white">2019</p>
+                </div>
+                <div class="card-body">
+                    <h4 class="card-title">Customer Support</h4>
+                    <h5 class="card-title">2019...</h5>
+                    <p class="card-text">Nullam orci mi, gravida nec elit sed, ultricies interdum turpis. Donec ut auctor enim, a faucibus turpis. Praesent tristique mi tincidunt orci vehicula, at ullamcorper dui pellentesque. Praesent nec lorem eu sapien lacinia aliquam ac nec sem. Praesent luctus ex vitae blandit lobortis. Curabitur in scelerisque velit. Nunc feugiat dapibus nisi non consectetur.&nbsp;<br></p><a class="card-link" href="#" data-bs-target="#modal-3" data-bs-toggle="modal">Read More...</a>
+                </div>
+            </div>
+            <div class="sectionwrap"></div>
+        </section>
+        <div class="modal fade" role="dialog" tabindex="-1" id="modal-1">
+            <div class="modal-dialog modal-dialog-centered" role="document">
+                <div class="modal-content">
+                    <div class="modal-header bg-info">
+                        <h4 class="modal-title">Indoor, LTD</h4><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p><br>Quisque tincidunt scelerisque tellus, nec maximus magna viverra non. In blandit dictum consequat. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. In eget magna libero. Nullam ac sagittis quam. Donec magna metus, volutpat et tristique non, tempor iaculis dui. Phasellus lobortis ligula ut mattis elementum. Mauris consequat luctus ipsum a placerat. Vestibulum neque leo, sagittis et bibendum vitae, bibendum eu mi.<br><br></p>
+                    </div>
+                    <div class="modal-footer"><button class="btn btn-light" type="button" data-bs-dismiss="modal">Close</button></div>
+                </div>
+            </div>
+        </div>
+        <div class="modal fade" role="dialog" tabindex="-1" id="modal-2">
+            <div class="modal-dialog modal-dialog-centered" role="document">
+                <div class="modal-content">
+                    <div class="modal-header bg-info">
+                        <h4 class="modal-title">Mail, S.L.</h4><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p>Ut eget dui sit amet dolor vulputate porta vel a lacus. Duis auctor id est sed semper. In at tortor vel mi hendrerit ultrices. Morbi dictum et neque a vulputate. Maecenas sagittis orci et libero luctus, vitae convallis arcu elementum. Ut mollis aliquet ipsum. Nulla vulputate erat ut ligula tristique, ac porttitor mi condimentum. Donec consectetur tincidunt ultricies. Pellentesque aliquam, velit quis posuere fringilla, risus lectus rhoncus lectus, sed ultricies turpis eros id est.<br><br></p>
+                    </div>
+                    <div class="modal-footer"><button class="btn btn-light" type="button" data-bs-dismiss="modal">Close</button></div>
+                </div>
+            </div>
+        </div>
+        <div class="modal fade" role="dialog" tabindex="-1" id="modal-3">
+            <div class="modal-dialog modal-dialog-centered" role="document">
+                <div class="modal-content">
+                    <div class="modal-header bg-info">
+                        <h4 class="modal-title">Balancer</h4><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p>Fusce id lectus sed tellus viverra bibendum. Sed pharetra ac erat et lobortis. Nulla mollis feugiat ligula, eget cursus mi scelerisque at. Vestibulum id justo convallis, ullamcorper ligula et, sodales arcu. Pellentesque scelerisque elementum ullamcorper. Aliquam sagittis nunc et dolor gravida, ac lobortis velit imperdiet. Mauris pellentesque elit ac neque luctus, varius blandit magna interdum. Ut placerat est ut sem aliquam, ut sollicitudin massa faucibus. Nullam in iaculis mi.&nbsp;<br></p>
+                    </div>
+                    <div class="modal-footer"><button class="btn btn-light" type="button" data-bs-dismiss="modal">Close</button></div>
+                </div>
+            </div>
+        </div>
+        <section data-aos="fade" id="testimonials">
+            <div class="row g-0 title">
+                <div class="col mx-2">
+                    <h2><i class="fas fa-user-friends mx-3"></i>They talk about me...&nbsp;</h2>
+                </div>
+            </div>
+            <div class="mx-auto" style="width: 85%;">
+                <div class="row my-slider card-group">
+                    <div class="col">
+                        <div class="card h-100"><img class="rounded-circle img-fluid card-img-top w-100 d-block" src="assets/img/testimonials1.jpg">
+                            <div class="card-body">
+                                <h4 class="card-title">John Doe</h4>
+                                <h6 class="card-title">CEO</h6>
+                                <div class="text-center d-lg-flex align-items-lg-center quote-sep">
+                                    <hr><i class="fas fa-quote-left"></i>
+                                    <hr>
+                                </div>
+                                <p class="card-text">Morbi eu velit consequat, hendrerit odio quis, bibendum augue. Sed nec placerat tellus, accumsan laoreet velit. Donec accumsan elit vitae tincidunt laoreet. Mauris iaculis elit ut mauris dapibus, sed molestie eros sollicitudin. Nulla a tempor metus. Phasellus eu lorem iaculis, dignissim sapien et, cursus ante. Vestibulum ornare bibendum tellus nec.<br></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100"><img class="rounded-circle img-fluid card-img-top w-100 d-block" src="assets/img/testimonials2.jpg">
+                            <div class="card-body">
+                                <h4 class="card-title">Meril Sandy</h4>
+                                <h6 class="card-title">CEO</h6>
+                                <div class="text-center d-lg-flex align-items-lg-center quote-sep">
+                                    <hr><i class="fas fa-quote-left"></i>
+                                    <hr>
+                                </div>
+                                <p class="card-text">Sed et lacinia augue. Aenean risus massa, bibendum a orci id, bibendum placerat nisl. Sed ut lectus et lorem ultrices posuere sed ac orci. Donec sit amet diam aliquet, tristique eros vehicula, pulvinar leo. Nullam vestibulum mi quis aliquam dignissim. Donec sed dictum purus. Morbi et tempor metus. Donec egestas.<br></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100"><img class="rounded-circle img-fluid card-img-top w-100 d-block" src="assets/img/testimonials3.jpg">
+                            <div class="card-body">
+                                <h4 class="card-title">Peter Doe</h4>
+                                <h6 class="card-title">Manager</h6>
+                                <div class="text-center d-lg-flex align-items-lg-center quote-sep">
+                                    <hr><i class="fas fa-quote-left"></i>
+                                    <hr>
+                                </div>
+                                <p class="card-text">Fusce in mauris consequat, finibus lectus nec, tristique justo. Phasellus molestie placerat lorem in gravida. Donec fermentum massa justo, eget vehicula massa tristique vitae. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam in metus eu neque sodales venenatis. Mauris mollis massa elit, sed blandit risus imperdiet ac. Maecenas quis.<br></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100"><img class="rounded-circle img-fluid card-img-top w-100 d-block" src="assets/img/testimonials4.jpg">
+                            <div class="card-body">
+                                <h4 class="card-title">John Snow</h4>
+                                <h6 class="card-title">Developer</h6>
+                                <div class="text-center d-lg-flex align-items-lg-center quote-sep">
+                                    <hr><i class="fas fa-quote-left"></i>
+                                    <hr>
+                                </div>
+                                <p class="card-text">Proin nisl massa, accumsan eu dui vel, ultrices scelerisque ante. Fusce imperdiet interdum porta. In hac habitasse platea dictumst. Vivamus id pretium metus, non condimentum mi. Sed scelerisque sagittis sem sit amet venenatis. Aenean non bibendum eros, sed sollicitudin nibh.&nbsp;<br></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section data-aos="fade" id="contact" class="mx-auto">
+            <form class="needs-validation" method="post" novalidate="" id="contactForm">
+                <h2 class="text-center title">Get in touch</h2>
+                <div class="row row-cols-1 row-cols-md-2 pt-3">
+                    <div class="col-12 col-md-5">
+                        <div class="mb-3"><input class="form-control" type="text" name="name" placeholder="Name" required=""></div>
+                        <div class="mb-3"><input class="form-control" type="text" name="subject" placeholder="Subject" required=""></div>
+                        <div class="mb-3"><input class="form-control is-invalid" type="email" name="email" placeholder="Email" required=""><!-- Start: The Error Message --><small class="form-text text-danger">Please enter a correct email address.</small><!-- End: The Error Message -->
+                        </div>
+                        <div class="mb-3"><button class="btn btn-primary" type="submit"  >send </button></div>
+                    </div>
+                    <div class="col-12 col-md-7">
+                        <div class="mb-3"><textarea class="form-control" name="message" placeholder="Message" rows="10" required=""></textarea></div>
+                    </div>
+                </div>
+            </form>
+        </section>
+    </article><!-- Start: Footer Clean -->
+    <footer class="footer-clean">
+        <div class="container">
+            <div class="row g-0 justify-content-center">
+                <!-- Start: About -->
+                <div class="col-sm-6 col-md-4 item">
+                    <h3>About</h3>
+                    <ul>
+                        <li><a href="#">Sam Lorentz</a></li>
+                        <li><a href="#">Edimburg</a></li>
+                    </ul>
+                </div><!-- End: About -->
+               
+               
+            </div>
+        </div>
+    </footer><!-- End: Footer Clean -->
+    <div class="modal fade" role="dialog" tabindex="-1" id="respForm">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-header bg-info">
+                    <h5 class="modal-title">Contacto</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p></p>
+                </div>
+                <div class="modal-footer"><button class="btn btn-light" type="button" data-bs-dismiss="modal">Close</button></div>
+            </div>
+        </div>
+    </div>    
+    <script src="bootstrap/js/bootstrap.min.js"></script>
+    <script src="js/aos.js"></script>
+    <script src="js/tiny-slider.js"></script>
+    <script src="js/progress_circle.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
